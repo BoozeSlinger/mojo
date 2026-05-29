@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 
 export default function About() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -27,8 +28,16 @@ export default function About() {
   return (
     <section ref={sectionRef} id="about">
       <div className="about-section">
-        {/* Portrait placeholder */}
-        <div className="about-portrait reveal" />
+        {/* Portrait */}
+        <div className="about-portrait reveal">
+          <Image
+            src="/mojo-logo.png"
+            alt="Mojo"
+            fill
+            style={{ objectFit: 'cover', objectPosition: 'center top' }}
+            sizes="(max-width: 920px) 100vw, 50vw"
+          />
+        </div>
 
         {/* Text */}
         <div>

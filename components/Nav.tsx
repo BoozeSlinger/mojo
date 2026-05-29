@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 
 const links = [
   { label: 'Photography', href: '#portfolio' },
@@ -15,7 +16,10 @@ export default function Nav() {
   return (
     <>
       <nav className="nav">
-        <a href="#" className="nav-brand">MOJO</a>
+        <a href="#" className="nav-brand">
+          <Image src="/mojo-logo.png" alt="MOJO" width={48} height={48} className="nav-logo" priority />
+          MOJO
+        </a>
         <ul className="nav-links">
           {links.map((l) => (
             <li key={l.href}>

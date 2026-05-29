@@ -246,6 +246,17 @@ img, svg {
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--bone);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 6px rgba(226,84,43,0.4));
 }
 
 .nav-links {
